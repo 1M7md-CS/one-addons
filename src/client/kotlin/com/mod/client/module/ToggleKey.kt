@@ -8,7 +8,6 @@ import com.odtheking.odin.events.core.on
 import com.odtheking.odin.features.Module
 import net.minecraft.client.KeyMapping
 import net.minecraft.network.chat.Component
-import org.lwjgl.glfw.GLFW
 
 object ToggleKey : Module(
     name = "Toggle Key",
@@ -30,12 +29,11 @@ object ToggleKey : Module(
                 if (toggled) {
                     findKeyMapping(key)?.let { setKeyMappingDown(it, false) }
                 }
-                prevKeyState = GLFW.glfwGetKey(mc.window.handle(), key.value) == GLFW.GLFW_PRESS
+                prevKeyState = InputConstants.isKeyDown(key.value)
                 return@on
             }
 
-            val window = mc.window.handle()
-            val nowPressed = GLFW.glfwGetKey(window, key.value) == GLFW.GLFW_PRESS
+            val nowPressed = InputConstants.isKeyDown(key.value)
 
             if (nowPressed && !prevKeyState) {
                 toggled = !toggled

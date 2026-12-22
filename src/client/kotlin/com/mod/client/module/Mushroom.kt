@@ -7,6 +7,7 @@ import com.odtheking.odin.features.Module
 import net.minecraft.core.BlockPos
 import net.minecraft.core.Direction
 import net.minecraft.world.InteractionHand
+import net.minecraft.world.item.component.SwingAnimation
 import net.minecraft.world.level.block.Blocks
 import net.minecraft.world.phys.BlockHitResult
 import net.minecraft.world.phys.HitResult
@@ -50,7 +51,7 @@ object Mushroom : Module(
                     }
                     breakAttempts++
                     gameMode.startDestroyBlock(pos, Direction.UP)
-                    player.swing(InteractionHand.MAIN_HAND)
+                    player.swing(InteractionHand.MAIN_HAND, SwingAnimation.DEFAULT, false)
                     breakCooldown = ThreadLocalRandom.current().nextInt(
                         MUSHROOM_BREAK_COOLDOWN_MIN, MUSHROOM_BREAK_COOLDOWN_MAX + 1
                     )

@@ -58,7 +58,7 @@ object AutoJump : Module(
                 val above = level.getBlockState(blockPos.above())
                 if (!above.isAir) continue
 
-                val headPos = BlockPos(player.blockPosition().above(2))
+                val headPos = player.blockPosition().above(2)
                 if (!level.getBlockState(headPos).isAir) continue
 
                 setKeyMappingDown(mc.options.keyJump, true)

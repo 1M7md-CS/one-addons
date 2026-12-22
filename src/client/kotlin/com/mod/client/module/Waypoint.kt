@@ -31,8 +31,7 @@ object Waypoint : Module(
             val key = saveKey
             if (key == InputConstants.UNKNOWN) return@on
 
-            val window = mc.window.handle()
-            val nowPressed = org.lwjgl.glfw.GLFW.glfwGetKey(window, key.value) == org.lwjgl.glfw.GLFW.GLFW_PRESS
+            val nowPressed = InputConstants.isKeyDown(key.value)
             if (nowPressed && !prevKeyState) {
                 val player = mc.player ?: return@on
                 loadWaypoints()
