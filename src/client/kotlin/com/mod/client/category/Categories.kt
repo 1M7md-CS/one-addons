@@ -4,5 +4,5 @@ import com.odtheking.odin.features.Category
 
 object Categories {
     @JvmField
-    val ONEADDONS = Category.custom("OneAddons", 860, 10)
+    val ONEADDONS = Category.custom("OneAddons", 5, 120)
 }

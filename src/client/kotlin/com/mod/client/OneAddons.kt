@@ -10,16 +10,14 @@ import com.mod.client.module.PlaceOnPosition
 import com.mod.client.module.SwapAssist
 import com.mod.client.module.ToggleKey
 import com.mod.client.module.Waypoint
-import com.odtheking.odin.config.ModuleConfig
 import com.odtheking.odin.features.ModuleManager
 import net.fabricmc.api.ClientModInitializer
 
 class OneAddons : ClientModInitializer {
 
     override fun onInitializeClient() {
-        val moduleConfig = ModuleConfig("oneaddons")
         ModuleManager.registerModules(
-            moduleConfig,
+            ModuleManager.odinConfig,
             AutoExperiment,
             AutoJump,
             Mushroom,
