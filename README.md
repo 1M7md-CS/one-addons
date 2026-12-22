@@ -1,6 +1,6 @@
 # OneAddons
 
-Client-side Fabric mod for Minecraft 26.2 with automation utilities for Hypixel SkyBlock.
+Client-side Fabric mod for Minecraft 26.3 with automation utilities for Hypixel SkyBlock.
 
 Powered by **Odin API** — all configuration is done through Odin's GUI
 
@@ -21,11 +21,11 @@ Powered by **Odin API** — all configuration is done through Odin's GUI
 
 ## Requirements
 
-- Minecraft 26.2
-- Fabric Loader >= 0.19.5
-- Fabric API >= 0.161.0+26.2
+- Minecraft 26.3
+- Fabric Loader >= 0.20.1
+- Fabric API >= 0.170.0+26.3
 - Fabric Language Kotlin >= 1.14.2+kotlin.2.4.21
-- Odin >= 0.3.6
+- Odin >= 0.4.2
 - Java >= 25
 
 ## Building
